@@ -44,6 +44,21 @@
   padding: 0.08rem 0.35rem;
   border-radius: 0.25rem;
   color: #e5e5e5;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 640px) {
+  .mono-chip {
+    white-space: nowrap;
+  }
+}
+
+/* Hide horizontal scrollbar on touch tab strip while keeping scroll functional */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 

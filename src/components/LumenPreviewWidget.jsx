@@ -124,7 +124,7 @@ export default function LumenPreviewWidget({
               type="button"
               onClick={() => onSelectScreen(screen.id)}
               title={screen.label}
-              className={`relative rounded-sm border px-1 py-1.5 font-mono text-[9px] font-medium transition-colors ${
+              className={`relative rounded-sm border px-1 py-2 font-mono text-[9px] font-medium transition-colors sm:py-1.5 ${
                 isActive
                   ? isErrorScreen
                     ? 'border-[#EF4444] bg-[#1A0D0D] text-[#F87171]'
@@ -158,16 +158,16 @@ export default function LumenPreviewWidget({
       <div className="overflow-hidden rounded-lg border border-[#222222] bg-[#000000]">
         {/* HeaderBrand.qml */}
         <div className="border-b border-[#181818] px-3.5 py-3">
-          <div className="flex items-center justify-between">
-            <div>
+          <div className="flex items-center justify-between gap-2">
+            <div className="min-w-0">
               <div className="text-sm font-semibold tracking-tight text-white">
                 Lum<span className="text-[#22C55E]">e</span>n
               </div>
-              <div className="font-mono text-[8px] uppercase tracking-[0.2em] text-[#22C55E]">
+              <div className="truncate font-mono text-[8px] uppercase tracking-[0.18em] text-[#22C55E]">
                 Light upon the unseen
               </div>
             </div>
-            <span className="rounded-sm border border-[#222222] bg-[#0A0A0A] px-1.5 py-0.5 font-mono text-[8px] text-[#8A8A8A]">
+            <span className="shrink-0 rounded-sm border border-[#222222] bg-[#0A0A0A] px-1.5 py-0.5 font-mono text-[8px] text-[#8A8A8A]">
               {activeScreen === 'home' ? 'HeaderBrand.qml' : currentMeta.tag}
             </span>
           </div>

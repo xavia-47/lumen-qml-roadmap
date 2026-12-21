@@ -5,7 +5,7 @@ import { Check, RotateCcw, CircleSlash } from 'lucide-react';
 export default function Toast({ toast }) {
   return (
     <div
-      className="pointer-events-none fixed bottom-5 right-5 z-50 flex flex-col items-end gap-2"
+      className="pointer-events-none fixed bottom-4 left-4 right-4 z-50 flex flex-col items-center gap-2 sm:bottom-5 sm:left-auto sm:right-5 sm:items-end"
       aria-live="polite"
     >
       <AnimatePresence>

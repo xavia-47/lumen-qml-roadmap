@@ -170,7 +170,7 @@ export default function App() {
         aria-label="Roadmap navigation"
         className="border-b border-[#222222] bg-[#000000]"
       >
-        <div className="mx-auto flex max-w-[1380px] overflow-x-auto px-4 sm:px-6">
+        <div className="no-scrollbar mx-auto flex max-w-[1380px] overflow-x-auto px-4 sm:px-6">
           {TABS.map((tab) => {
             const isActive = activeTab === tab.id;
             const count = getTabCount(tab.id);

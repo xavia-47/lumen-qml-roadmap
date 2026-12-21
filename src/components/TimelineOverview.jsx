@@ -295,8 +295,8 @@ export default function TimelineOverview({
             Lumen Screen Mapping
           </h3>
         </div>
-        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-5">
-          {LUMEN_SCREENS.map((screen) => {
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
+          {LUMEN_SCREENS.map((screen, index) => {
             const isHighlighted = highlightedScreens?.includes(screen.id);
             const isError = screen.id === 'trip-over' || screen.id === 'obd-error';
             return (
@@ -305,6 +305,8 @@ export default function TimelineOverview({
                 type="button"
                 onClick={() => onHighlightScreens([screen.id])}
                 className={`rounded-sm border p-2.5 text-left transition-colors ${
+                  index === LUMEN_SCREENS.length - 1 ? 'col-span-2 sm:col-span-1' : ''
+                } ${
                   isHighlighted
                     ? isError
                       ? 'border-[#EF4444]/60 bg-[#140B0B]'
